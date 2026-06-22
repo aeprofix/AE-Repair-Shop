@@ -1,0 +1,33 @@
+AE PRO FIX REPAIR OS ONLINE v1 CHANGELOG
+
+Major upgrade from local Excel/HTA concept to online cloud system.
+
+Added:
+- Firebase Auth login username/password
+- Firebase Firestore cloud database
+- Realtime cloud sync architecture
+- PWA support
+- Premium web UI
+- Dark/light mode
+- Global search
+- Manual Item and Description in Repair Job
+- Delete buttons
+- Premium invoice with logo and QR
+- Excel multi-sheet export
+- Excel/JSON import
+- Backup JSON
+- Online deployment files
+
+Kept functional direction:
+- Dashboard
+- Jobs
+- Customers
+- Inventory
+- PriceBook reference
+- Payments
+- Warranty
+- Reports
+- Expenses
+- Settings
+- Invoice
+- WhatsApp customer update

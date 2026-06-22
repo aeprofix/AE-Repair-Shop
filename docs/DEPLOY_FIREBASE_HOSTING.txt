@@ -1,0 +1,16 @@
+DEPLOY TO FIREBASE HOSTING
+
+Install Firebase CLI once:
+npm install -g firebase-tools
+
+Login:
+firebase login
+
+Inside this project folder:
+firebase use YOUR_FIREBASE_PROJECT_ID
+firebase deploy
+
+After deploy, Firebase gives you a live URL.
+Open that URL from any PC/phone. All data will sync through Firestore.
+
+If firebase use fails, copy .firebaserc.example to .firebaserc and replace project id.

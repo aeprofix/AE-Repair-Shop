@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#fff"/>
+  <rect x="36" y="36" width="132" height="132" fill="#111827"/><rect x="64" y="64" width="76" height="76" fill="#fff"/><rect x="84" y="84" width="36" height="36" fill="#111827"/>
+  <rect x="344" y="36" width="132" height="132" fill="#111827"/><rect x="372" y="64" width="76" height="76" fill="#fff"/><rect x="392" y="84" width="36" height="36" fill="#111827"/>
+  <rect x="36" y="344" width="132" height="132" fill="#111827"/><rect x="64" y="372" width="76" height="76" fill="#fff"/><rect x="84" y="392" width="36" height="36" fill="#111827"/>
+  <g fill="#111827">
+    <rect x="214" y="44" width="34" height="34"/><rect x="282" y="44" width="34" height="34"/><rect x="214" y="112" width="102" height="34"/>
+    <rect x="214" y="214" width="34" height="34"/><rect x="282" y="214" width="34" height="34"/><rect x="350" y="214" width="34" height="34"/><rect x="418" y="214" width="34" height="34"/>
+    <rect x="214" y="282" width="102" height="34"/><rect x="350" y="282" width="34" height="34"/><rect x="418" y="282" width="34" height="34"/>
+    <rect x="214" y="350" width="34" height="34"/><rect x="282" y="350" width="34" height="102"/><rect x="350" y="350" width="102" height="34"/>
+    <rect x="214" y="418" width="34" height="34"/><rect x="350" y="418" width="34" height="34"/><rect x="418" y="418" width="34" height="34"/>
+  </g>
+  <text x="256" y="500" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#111827">REPLACE WITH YOUR PAYMENT QR</text>
+</svg>

@@ -1,0 +1,17 @@
+MIGRATE DATA FROM OLD SYSTEM
+
+Option 1: Import Excel
+1. Open AE PRO FIX Online.
+2. Go to Settings.
+3. Click Import Excel.
+4. Select the exported workbook from old system.
+5. The app imports sheets that match collection names:
+   jobs, customers, inventory, pricebook, partUsage, payments, warranty, expenses, suppliers
+
+Option 2: Manual recreate
+Use the same forms in the system to key in existing data.
+
+Option 3: JSON backup
+If old system has database.json, go to Settings > Import Excel and choose JSON file.
+
+After import, press Export Excel for backup.

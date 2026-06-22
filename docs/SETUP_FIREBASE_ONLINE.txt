@@ -1,0 +1,32 @@
+SETUP FIREBASE ONLINE DATABASE
+
+1. Go to Firebase Console.
+2. Create project, example: ae-pro-fix-system.
+3. Add Web App.
+4. Copy Firebase config.
+5. Open firebase-config.js.
+6. Replace placeholder values with your Firebase config.
+
+Example:
+window.AE_FIREBASE_CONFIG = {
+  apiKey: "AIza...",
+  authDomain: "ae-pro-fix-system.firebaseapp.com",
+  projectId: "ae-pro-fix-system",
+  storageBucket: "ae-pro-fix-system.appspot.com",
+  messagingSenderId: "123456789",
+  appId: "1:123456789:web:abcdef"
+};
+
+7. Enable Authentication > Sign-in method > Email/Password.
+8. Enable Firestore Database > Create database.
+9. Deploy firestore.rules.
+10. Run app.
+11. On login page, use username admin and password 1234, then click Create First Admin once.
+12. Login again.
+
+USERNAME LOGIN
+The system converts username to Firebase email internally:
+admin => admin@aeprofix.local
+
+CHANGE ADMIN PASSWORD
+Use Firebase Console > Authentication > Users > select admin@aeprofix.local > Reset password.
